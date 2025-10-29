@@ -1,0 +1,8 @@
+# ninja log v6
+11	412	7834789619841172	CMakeFiles/BlueMarble.dir/Camera.cpp.obj	da2d9cac4641cd
+19	653	7834789619921184	CMakeFiles/Matrizes.dir/Matrizes.cpp.obj	294d7544a68c7374
+6	856	7834789619801185	CMakeFiles/BlueMarble.dir/main.cpp.obj	777c133e8b87af76
+653	944	7834789626271184	Matrizes.exe	d81bb13e034cedc0
+14	1606	7834789619881191	CMakeFiles/Vetores.dir/Vetores.cpp.obj	746fd012a496b299
+70	609	7834797732888637	Vetores.exe	4a032d0883330cb5
+63	693	7834797732787048	BlueMarble.exe	81c954e8d64b574
